@@ -1,0 +1,5 @@
+<launch>
+  <!-- Load joint state controller -->
+  <rosparam file="$(find ur_gazebo)/config/ur10_controllers.yaml" command="load" />
+  <node name="joint_state_controller_spawner" pkg="controller_manager" type="spawner" args="--no-timeout joint_state_controller" />
+</launch>

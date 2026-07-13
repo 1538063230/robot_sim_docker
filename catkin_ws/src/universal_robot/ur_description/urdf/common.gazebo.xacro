@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro">
+
+  <!--
+    Compatibility shim for old-style UR robot xacro files.
+    This file provides the common.gazebo.xacro that was present
+    in older versions of ur_description (ROS Kinetic/Melodic).
+
+    The yixiuge_ur10_description.xacro already defines the ur10_robot macro
+    with full URDF links, so this file just provides the transmission
+    and gazebo includes it depends on.
+  -->
+
+  <xacro:include filename="$(find ur_description)/urdf/ur.transmission.xacro" />
+  <xacro:include filename="$(find ur_description)/urdf/ur.gazebo.xacro" />
+
+</robot>

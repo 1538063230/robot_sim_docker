@@ -1,0 +1,34 @@
+# === ROS 构建产物（不应上传，docker build 会从源码重新编译）===
+catkin_ws/build/
+catkin_ws/devel/
+catkin_ws/logs/
+catkin_ws/install/
+
+# === ROS 运行时生成文件 ===
+.catkin_workspace
+*.pyc
+__pycache__/
+save_checkboard_img/
+*.npz
+Registration_matrix.txt
+
+# === GPD 测试点云数据（运行时生成，体积大）===
+pcd_save/
+
+# === 日志 ===
+*.log
+catkin_ws/logs/
+
+# === 编辑器/系统文件 ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === 空的/临时文件夹 ===
+1.py/
+
+# === Docker 运行时 ===
+.docker.xauth

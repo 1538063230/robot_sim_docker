@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<launch>
+    <arg name="load_rviz" default="true"/>
+    <arg name="load_rqt_reconfigure" default="false"/>
+
+    <arg name="gui" default="true" doc="Starts gazebo gui" />
+
+    <include file="$(find yixiuge_ur10_moveit_config)/launch/yixiuge_ur_gazebo.launch">
+        <arg name="gui" value="$(arg gui)"/>
+    </include>
+
+    <include file="$(find yixiuge_ur10_moveit_config)/launch/yixiuge_ur10_moveit_planning_execution.launch">
+        <arg name="sim" value="true" />
+    </include>
+    <include file="$(find yixiuge_ur10_moveit_config)/launch/moveit_rviz.launch" if="$(arg load_rviz)"/>
+
+    <node pkg="rqt_reconfigure" type="rqt_reconfigure" name="rqt_reconfigure" output="screen" if="$(arg load_rqt_reconfigure)"/>
+
+</launch>

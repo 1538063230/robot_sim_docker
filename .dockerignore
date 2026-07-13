@@ -1,0 +1,10 @@
+# 编译产物：排除后 docker build 会从源码干净编译，确保跑最新代码
+catkin_ws/build
+catkin_ws/devel
+catkin_ws/logs
+catkin_ws/install
+
+# 其他无关缓存
+.git
+*.log
+__pycache__

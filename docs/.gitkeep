@@ -1,0 +1,10 @@
+# 此目录用于存放项目相关的图片、视频、文档等媒体资源
+
+# 可按实验分类建立子目录，例如：
+# docs/camera_calibration/   - 相机标定实验截图
+# docs/hand_eye_calibration/ - 手眼标定实验截图
+# docs/grasp/                - 抓取实验截图/视频
+# docs/data_collection/      - 数据采集实验截图
+# docs/videos/               - 演示视频
+
+# 保留此文件以保证空目录能被 git 跟踪

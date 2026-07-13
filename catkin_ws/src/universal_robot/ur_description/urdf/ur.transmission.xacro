@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro">
+
+  <!--
+    Compatibility shim: ur.transmission.xacro for old-style UR xacro files.
+    Just includes the new ur_transmissions.xacro from ur_description/inc/.
+  -->
+
+  <xacro:include filename="$(find ur_description)/urdf/inc/ur_transmissions.xacro" />
+
+</robot>
